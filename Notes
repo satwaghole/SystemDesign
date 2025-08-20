@@ -1,0 +1,30 @@
+Udemy course - Sadeep Kaul - Meta Lead - System Design Interview Guide for Software Architecture
+
+1. Choosing the right databse
+- need to consider functional + non-functional requirement
+Non-functional requirements are getting impacted by DB
+
+choice of the DB depends on -
+1. structure of the DB- 
+2. query pattern
+3. amount of scale need to handle 
+
+caching:-
+---------
+uses key-value pair mechanism - Redis(solution for cashing), memcash, 
+
+for storing 
+Image + videos - blob storage - amzon s3 DB
+CDN(content delivery N/w) - 
+
+For text seraching capability - like amazon
+text serach engine- elastic serach , solar - lucy 
+Fuzzy search - eg. user search for wrong spelling - airprot 
+Matrix like data - apps pushing e.g- cpu utilization/matrix monitoring etc - time series DB- nned to use OPen time series DB
+
+if we want to do Analystics on data - then ue can use  - Hadoop 
+->putting lot of data and getting offline reports 
+
+
+
+
