@@ -1,0 +1,60 @@
+
+Architectural Design Decisions
+1. Choosing Asynchronous vs. Synchronous Communication
+Decision: Whether services should communicate via asynchronous message queues or synchronous APIs.
+Impact:
+Asynchronous improves scalability and decoupling.
+Synchronous may offer better performance and simpler debugging.
+Trade-off: Scalability vs. latency and complexity.
+Concept: Use asynchronous messaging for future-proofing scalability, but be cautious of added complexity in error handling and message ordering 
+
+2. Minimum Viable Architecture (MVA)
+Decision: Build just enough architecture to support a Minimum Viable Product (MVP).
+Impact:
+Faster time-to-market.
+Risk of accumulating technical debt.
+Trade-off: Speed vs. long-term maintainability.
+Concept: MVA is a set of trade-offs that must be revisited as the product evolves 
+
+3. Framework and Tool Selection
+Decision: Use of frameworks like RabbitMQ, Kafka, or custom messaging layers.
+Impact:
+Frameworks accelerate development but impose constraints.
+Trade-off: Productivity vs. flexibility.
+Concept: Understand implicit decisions made by frameworks and plan for their evolution or replacement 
+
+4. Architectural Decision Records (ADRs)
+Decision: Documenting decisions explicitly.
+Impact:
+Improves transparency and future maintainability.
+Trade-off: Time spent documenting vs. long-term clarity.
+Concept: Focus ADRs on decisions that shape the system’s core abstractions and are costly to change 
+
+
+🔍 Key Concepts & Takeaways
+Trade-offs are inevitable: Architecture is about balancing competing Quality Attribute Requirements (QARs) like performance, scalability, and maintainability.
+Decisions are hypotheses: You can’t know if a decision is right until it’s tested in the real world.
+Experience matters: Making good trade-offs requires familiarity with similar problems and technologies.
+Release to learn: Real-world feedback is essential to validate architectural decisions.
+Frameworks make hidden decisions: Be aware of what’s being decided for you and whether those decisions align with your goals.
+Architecture is about shaping the solution: It defines the system’s fundamental data structures and algorithms
+
+ system satisfy its Quality Attribute Requirements (QARs).
+https://www.infoq.com/articles/trade-offs-minimizing-unhappiness/
+
+A simple example illustrates the point: local caching of data can improve response time by eliminating remote data access over a network, 
+but it can also reduce concurrency if caches become out of date, and it can reduce performance if the local caches have to be frequently refreshed
+
+Both of these can vary a lot in a dynamic system. How much to cache and how often to synchronize cache data depends on how often the data is accessed and how often it changes, both of which depend on real-world usage. The only way to evaluate this kind of trade-off is to build and release the part of the system that implements the trade-off and then look at how the system responds to various kinds of load.
+
+Releasing an MVP (minimum-viable product) always involves business trade-offs as well as technical trade-offs.
+
+Metrics for system design:-
+Latency
+Throughput - 
+Capacity of the system
+
+CPU Cache is Faster than > RAM > Disk > local n/w > Global n/w
+
+
+
