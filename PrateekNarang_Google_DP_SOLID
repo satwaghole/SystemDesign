@@ -1,0 +1,30 @@
+Master Proven Design Techniques and SOLID Principles to Build Robust and Scalable Systems! - Prateek Narang - Google
+
+UML-
+Unified Modeling Language to model systems
+● The idea is to have a uniform way to represent the classes, objects,
+relationships and interactions within simple or complex systems to make it
+easier for developers and stakeholders to understand and communicate about
+the system.
+
+Class: A blueprint for objects, defined with a name, attributes, and methods.
+○ Example: class User { name, age, login() }
+2. Interface: A contract that defines methods that a class must implement.
+○ Example: interface Loginable { login() }
+3. Object: An instance of a class at runtime.
+
+4. Association: A relationship between two classes that represents interactions between
+objects.
+
+5. Inheritance: Represents an "is-a" relationship, where a subclass inherits from a superclass.
+
+6. Composition: A stronger association where one object is part of another and cannot exist
+independently.
+
+7. Aggregation: A weaker form of association where one object contains another, but they can
+exist independently
+
+8. Dependency:- This is a relationship where one class relies on another in some way, often through method
+parameters, return types or temporary associations.
+
+9. Realization: A class implements the behavior defined by an interface.
